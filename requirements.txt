@@ -5,3 +5,8 @@ python-jose
 passlib[bcrypt]
 python-multipart
 python-dotenv
+pytest
+httpx
+requests
+beautifulsoup4
+slowapi
